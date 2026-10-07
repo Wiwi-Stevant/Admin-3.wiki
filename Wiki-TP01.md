@@ -3,6 +3,7 @@
 ## Objectif
 
 ## schema
+<img width="1241" height="929" alt="image" src="https://github.com/user-attachments/assets/1fd7d71e-92f2-45d3-93eb-6e6a57a93c27" />
 
 ## connection proxmox
 nous nous somme rendu sur le Proxmox de l'école via le (liens disponible dans le pdf)[https://hyp-01.lab.ephec-ti.be]. une fois sur le site, nous entrons notre login (stu06) et notre mot de passe, ensuite nous changeons le realm en *Proxmox VE authentication server*.
@@ -10,3 +11,14 @@ nous nous somme rendu sur le Proxmox de l'école via le (liens disponible dans l
 ## instalation
 ### Pfsense
 nous nous rendons ensuite sur l'hyp-02 -> 4063 (fwns0601). Pour le debut de l'instalation,
+
+
+
+
+
+
+#### interface vlan et wan
+une fois pfsense instaler, nous avons configurer les interface vlan et wan, nosu acons donc lier le wan au vtnet0, le lan au vtnet1 et nous acons mis le vtnet2 en optionnel.
+
+#### adresse ip
+une fois les vlan et wan configurer, nous passons aux adresse ip
