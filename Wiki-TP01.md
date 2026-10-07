@@ -21,4 +21,5 @@ nous nous rendons ensuite sur l'hyp-02 -> 4063 (fwns0601). Pour le debut de l'in
 une fois pfsense instaler, nous avons configurer les interface vlan et wan, nosu acons donc lier le wan au vtnet0, le lan au vtnet1 et nous acons mis le vtnet2 en optionnel.
 
 #### adresse ip
-une fois les vlan et wan configurer, nous passons aux adresse ip
+une fois les vlan et wan configurer, nous passons aux adresse ip. on commence par le wan, refuson de passer par DHCP et on met 172.31.90.6/24. pour le lan, nous mettons 192.31.90.254. nous refusons encore le dhcp et ne mettons pas d'ipv6
+<img width="1467" height="816" alt="image" src="https://github.com/user-attachments/assets/154c7965-e45a-40ca-8d87-d51d3e4a1643" />
