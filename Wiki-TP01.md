@@ -27,4 +27,8 @@ une fois les vlan et wan configurer, nous passons aux adresse ip. on commence pa
 une fois cela fait, on peux recommencer mais sur l'interface du lan vtnet1. ici nous refuson encore le dhcp et mettons l'ip 172.31.80.206/24.
 <img width="1467" height="816" alt="image" src="https://github.com/user-attachments/assets/959924a9-3ffd-4c26-983e-c75868b7379b" />
 
+## Configuration de Pfsens
+maintenant, nous pouvons nous rendre sur le site de configuration de pfsens depuis les machine ephec ou le VDI.
+nous pouvons ensuite aller sur connection a distance et rensegner l'ip qui nous est fournis `193.190.65.82:33892`. ensuite, nous entrons notre he et le mot de passe et nous arrivons sur la bonne vm. maintenant, nous pouvons nous rendre sur le site via l'ip de notre lan `172.31.80.206` et nous connecter
+
 
