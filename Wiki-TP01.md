@@ -32,5 +32,11 @@ maintenant, nous pouvons nous rendre sur le site de configuration de pfsens depu
 nous pouvons ensuite aller sur connection a distance et rensegner l'ip qui nous est fournis `193.190.65.82:33892`. ensuite, nous entrons notre he et le mot de passe et nous arrivons sur la bonne vm. maintenant, nous pouvons nous rendre sur le site via l'ip de notre lan `172.31.80.206` et nous y connecter. 
 
 une fois connecter, nous changeons le mot de passe et renommons les interface LAN et OPT1 en MGM et VMN.
+<img width="1226" height="550" alt="image" src="https://github.com/user-attachments/assets/7f0d537d-3f92-4f9c-a8ff-52050756d136" />
 
+maintenant, nous faisons un vlan dédié a notre groupe avec vtnet2(ne sais pas ce qu'il faut faire dans vlan tag type)
+<img width="1226" height="550" alt="image" src="https://github.com/user-attachments/assets/fbd16cd0-7554-4e02-b0b6-43fbf73a3fbc" />
+
+nous ajoutons ce vlan et l'activons dans ses parametre. nous lui donnons aussi une ipv4 statique du sous résaux 10.6.0.0/24 (10.6.0.254)
+<img width="1157" height="881" alt="image" src="https://github.com/user-attachments/assets/64041e87-f0b1-401e-94f4-9653ae016385" />
 
