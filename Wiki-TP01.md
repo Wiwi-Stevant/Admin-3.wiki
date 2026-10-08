@@ -31,12 +31,17 @@ une fois cela fait, on peux recommencer mais sur l'interface du lan vtnet1. ici 
 maintenant, nous pouvons nous rendre sur le site de configuration de pfsens depuis les machine ephec ou le VDI.
 nous pouvons ensuite aller sur connection a distance et rensegner l'ip qui nous est fournis `193.190.65.82:33892`. ensuite, nous entrons notre he et le mot de passe et nous arrivons sur la bonne vm. maintenant, nous pouvons nous rendre sur le site via l'ip de notre lan `172.31.80.206` et nous y connecter. 
 
+### Interface
 une fois connecter, nous changeons le mot de passe et renommons les interface LAN et OPT1 en MGM et VMN.
 <img width="1226" height="550" alt="image" src="https://github.com/user-attachments/assets/7f0d537d-3f92-4f9c-a8ff-52050756d136" />
 
-maintenant, nous faisons un vlan dédié a notre groupe avec vtnet2(ne sais pas ce qu'il faut faire dans vlan tag type)
+maintenant, nous faisons une interface dédié a notre groupe avec vtnet2(ne sais pas ce qu'il faut faire dans vlan tag type)
 <img width="1226" height="550" alt="image" src="https://github.com/user-attachments/assets/fbd16cd0-7554-4e02-b0b6-43fbf73a3fbc" />
 
-nous ajoutons ce vlan et l'activons dans ses parametre. nous lui donnons aussi une ipv4 statique du sous résaux 10.6.0.0/24 (10.6.0.254)
+nous ajoutons cette interface et l'activons dans ses parametre. nous lui donnons aussi une ipv4 statique du sous résaux 10.6.0.0/24 (10.6.0.254)
 <img width="1157" height="881" alt="image" src="https://github.com/user-attachments/assets/64041e87-f0b1-401e-94f4-9653ae016385" />
+
+### Firewall
+maintenant, nous devons nous occuper du firewall en ajoutant une nouvelle regle pour la nouvelle interface pour que le trafic de VMNet sois routé vers les autres interfaces si besoin (notamment vers le WAN pour l'accès à Internet).
+<img width="1178" height="899" alt="image" src="https://github.com/user-attachments/assets/b3c036bd-9fb0-400f-a710-25436231b9e2" />
 
