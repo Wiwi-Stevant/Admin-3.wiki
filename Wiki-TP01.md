@@ -31,6 +31,6 @@ une fois cela fait, on peux recommencer mais sur l'interface du lan vtnet1. ici 
 maintenant, nous pouvons nous rendre sur le site de configuration de pfsens depuis les machine ephec ou le VDI.
 nous pouvons ensuite aller sur connection a distance et rensegner l'ip qui nous est fournis `193.190.65.82:33892`. ensuite, nous entrons notre he et le mot de passe et nous arrivons sur la bonne vm. maintenant, nous pouvons nous rendre sur le site via l'ip de notre lan `172.31.80.206` et nous y connecter. 
 
-une fois connecter, nous changeons le mot de passe.
+une fois connecter, nous changeons le mot de passe et renommons les interface LAN et OPT1 en MGM et VMN.
 
 
