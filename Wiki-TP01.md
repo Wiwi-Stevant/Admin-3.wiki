@@ -45,3 +45,8 @@ nous ajoutons cette interface et l'activons dans ses parametre. nous lui donnons
 maintenant, nous devons nous occuper du firewall en ajoutant une nouvelle regle pour la nouvelle interface pour que le trafic de VMNet sois routé vers les autres interfaces si besoin (notamment vers le WAN pour l'accès à Internet).
 <img width="1178" height="899" alt="image" src="https://github.com/user-attachments/assets/b3c036bd-9fb0-400f-a710-25436231b9e2" />
 
+### DHCP
+ensuite on vas dans les parametre du dhcp pour la nouvelle interface pour l'activer et y mettre une pool range pour les ip des future vm.
+<img width="1178" height="899" alt="image" src="https://github.com/user-attachments/assets/7d672ccb-2433-4452-9e39-08be4362e521" />
+
+
