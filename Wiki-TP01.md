@@ -54,7 +54,7 @@ ensuite on vas dans les parametre du dhcp pour la nouvelle interface pour l'acti
 bla bla bla
 
 une fois le proxmox installer, on peux se rendre sur l'ip de celui ci depuis le jump serveur pour y configurer les switchs virtuel
-<img width="662" height="391" alt="image" src="https://github.com/user-attachments/assets/cadf8cd0-d7e6-4f52-8b40-ea72c18543d4" />
+<img width="653" height="359" alt="image" src="https://github.com/user-attachments/assets/659ec229-b2e1-44b7-8e0b-dc33c12fe9ab" />
 
 une fois le linux bridge fait, on peut s'occuper des disque 
 <img width="841" height="483" alt="image" src="https://github.com/user-attachments/assets/6f32e745-09fe-42c3-9c0b-541b57726e33" />
