@@ -75,3 +75,6 @@ on essaye de ping (ici j'ai fait de la merde car je ping depuis le proxmod tout 
 <img width="795" height="598" alt="image" src="https://github.com/user-attachments/assets/42e16dd1-4be6-411e-9c7e-5ccfad33db87" />
 <img width="795" height="598" alt="image" src="https://github.com/user-attachments/assets/2de40e3a-253f-4aa7-912d-e17547984f87" />
 <img width="795" height="598" alt="image" src="https://github.com/user-attachments/assets/6adf61ea-86e5-4533-86bd-af713ccffd43" />
+
+probleme avec le dhcp (pas étonnant)
+<img width="1919" height="926" alt="image" src="https://github.com/user-attachments/assets/999026b7-bbe6-40c8-ae9a-9394012f107c" />
