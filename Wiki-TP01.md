@@ -67,6 +67,11 @@ pour installer debian, on vas dans la partie iso image du disque local et on col
 on cree un vlan avec une ip 
 <img width="631" height="397" alt="image" src="https://github.com/user-attachments/assets/86c3323a-b7d9-4f70-a572-bf5e2a360189" />
 
-on essaye de ping 
+on essaye de ping (ici j'ai fait de la merde car je ping depuis le proxmod tout au dessus (de dehors du jump serveur) et en plus je ping la mauvaise ip (quand je fait les chose correctement ça marche pas mais vsy on aura les probleme plus tard tant pis))
 <img width="616" height="448" alt="image" src="https://github.com/user-attachments/assets/94a0788e-260b-4e2a-8b8e-b08bb158c9c7" />
  
+### deploiment des vm
+<img width="795" height="598" alt="image" src="https://github.com/user-attachments/assets/5f99b0d6-3b72-47c9-b711-960537acd119" />
+<img width="795" height="598" alt="image" src="https://github.com/user-attachments/assets/42e16dd1-4be6-411e-9c7e-5ccfad33db87" />
+<img width="795" height="598" alt="image" src="https://github.com/user-attachments/assets/2de40e3a-253f-4aa7-912d-e17547984f87" />
+<img width="795" height="598" alt="image" src="https://github.com/user-attachments/assets/6adf61ea-86e5-4533-86bd-af713ccffd43" />
