@@ -49,4 +49,15 @@ maintenant, nous devons nous occuper du firewall en ajoutant une nouvelle regle 
 ensuite on vas dans les parametre du dhcp pour la nouvelle interface pour l'activer et y mettre une pool range pour les ip des future vm.
 <img width="1178" height="899" alt="image" src="https://github.com/user-attachments/assets/7d672ccb-2433-4452-9e39-08be4362e521" />
 
+## installation du de proxmox dans la 2eme vm
 
+bla bla bla
+
+une fois le proxmox installer, on peux se rendre sur l'ip de celui ci depuis le jump serveur pour y configurer les switchs virtuel
+<img width="662" height="391" alt="image" src="https://github.com/user-attachments/assets/cadf8cd0-d7e6-4f52-8b40-ea72c18543d4" />
+
+une fois le linux bridge fait, on peut s'occuper des disque 
+<img width="841" height="483" alt="image" src="https://github.com/user-attachments/assets/6f32e745-09fe-42c3-9c0b-541b57726e33" />
+
+pour installer debian, on vas dans la partie iso image du disque local et on colle le lien. seulement, quand on regarde dans nos fichier on a la version 13.7.0 et non la 13.1.0, il faut donc changer cette partie dans l'url du pdf.
+<img width="669" height="277" alt="image" src="https://github.com/user-attachments/assets/ebf53d63-0127-46cd-bc3e-7007004fd7a0" />
