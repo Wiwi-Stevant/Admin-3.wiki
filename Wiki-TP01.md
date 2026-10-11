@@ -5,7 +5,7 @@
 # Installation and discovery of the Proxmox hypervisor
 
 ## Objectif
-L'Objectif de ce tp est de préparer l'infrastructure que nous allons utiliser pour les tp d'admin 3. nous allons donc utiliser proxmox qui possedera 3 vms, 2 autres proxmox et un Pfsense. les 2 sous proxmox aurons aux aussi 2 vms plus tard.
+L'objectif de ce TP est de préparer l'infrastructure que nous allons utiliser pour les TP d'admin 3. Nous allons donc utiliser Proxmox qui possédera 3 VMs, 2 autres Proxmox et un Pfsense. Les 2 sous-proxmox auront aussi 2 VMs plus tard.
 
 ## Schéma réseau
 <img width="1218" height="832" alt="image" src="https://github.com/user-attachments/assets/315177aa-0335-43cc-9db3-2789443b696c" />
