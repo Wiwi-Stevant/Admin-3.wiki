@@ -5,9 +5,10 @@
 # Installation and discovery of the Proxmox hypervisor
 
 ## Objectif
+L'Objectif de ce tp est de préparer l'infrastructure que nous allons utiliser pour les tp d'admin 3. nous allons donc utiliser proxmox qui possedera 3 vms, 2 autres proxmox et un Pfsense. les 2 sous proxmox aurons aux aussi 2 vms plus tard.
 
-## Schéma
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/1fd7d71e-92f2-45d3-93eb-6e6a57a93c27" />
+## Schéma réseau
+<img width="1218" height="832" alt="image" src="https://github.com/user-attachments/assets/315177aa-0335-43cc-9db3-2789443b696c" />
 
 ## Connexion à Proxmox
 Nous nous sommes rendus sur le Proxmox de l'école via le (liens disponible dans le pdf)[https://hyp-01.lab.ephec-ti.be]. Une fois sur le site, nous entrons notre login (stu06) et notre mot de passe. Ensuite, nous changeons le realm en *Proxmox VE authentication server*.
@@ -75,6 +76,3 @@ Nous essayons d'effectuer un ping pour vérifier la connectivité réseau.
 
 Nous avons un problème avec le DHCP (pas étonnant)
 <img width="1919" height="926" alt="image" src="https://github.com/user-attachments/assets/999026b7-bbe6-40c8-ae9a-9394012f107c" />
-
-# Schéma réseau
-<img width="1218" height="832" alt="image" src="https://github.com/user-attachments/assets/315177aa-0335-43cc-9db3-2789443b696c" />
