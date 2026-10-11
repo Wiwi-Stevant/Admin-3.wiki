@@ -62,13 +62,13 @@ une fois le linux bridge fait, on peut s'occuper des disque
 pour installer debian, on vas dans la partie iso image du disque local et on colle le lien. seulement, quand on regarde dans nos fichier on a la version 13.7.0 et non la 13.1.0, il faut donc changer cette partie dans l'url du pdf.
 <img width="669" height="277" alt="image" src="https://github.com/user-attachments/assets/ebf53d63-0127-46cd-bc3e-7007004fd7a0" />
 
-### on teste que la connection vlan
+### on teste la connection vlan
 
-on cree un vlan avec une ip 
+on cree un vlan avec une ip qu'on retirera apres   
 <img width="631" height="397" alt="image" src="https://github.com/user-attachments/assets/86c3323a-b7d9-4f70-a572-bf5e2a360189" />
 
-on essaye de ping (ici j'ai fait de la merde car je ping depuis le proxmod tout au dessus (de dehors du jump serveur) et en plus je ping la mauvaise ip (quand je fait les chose correctement ça marche pas mais vsy on aura les probleme plus tard tant pis))
-<img width="616" height="448" alt="image" src="https://github.com/user-attachments/assets/94a0788e-260b-4e2a-8b8e-b08bb158c9c7" />
+on essaye de ping 
+<img width="811" height="471" alt="image" src="https://github.com/user-attachments/assets/3917b23a-3f79-42e8-a372-77ec4e994cd3" />
  
 ### deploiment des vm
 <img width="795" height="598" alt="image" src="https://github.com/user-attachments/assets/5f99b0d6-3b72-47c9-b711-960537acd119" />
