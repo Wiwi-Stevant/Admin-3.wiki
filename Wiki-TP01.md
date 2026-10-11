@@ -57,7 +57,7 @@ Une fois le Proxmox installé, nous pouvons nous rendre sur l'IP de celui-ci dep
 Une fois le linux bridge créé, nous pouvons nous occuper des disques. 
 <img width="841" height="483" alt="image" src="https://github.com/user-attachments/assets/6f32e745-09fe-42c3-9c0b-541b57726e33" />
 
-Pour installer Debian, nous allons dans la partie « ISO Images » du disque local et nous collons le lien. Cependant, lorsque nous regardons dans nos fichiers, nous avons la version 13.7.0 et non la 13.1.0. Il faut donc modifier cette partie dans l'URL dans le PDF.
+Pour installer Debian, nous allons dans la partie « ISO Images » du disque local et nous collons le lien. Cependant, lorsque nous regardons dans nos fichiers, nous avons la version 13.7.0 et non la 13.1.0. Il faut donc modifier cette partie dans l'URL dans le PDF.  
 <img width="669" height="277" alt="image" src="https://github.com/user-attachments/assets/ebf53d63-0127-46cd-bc3e-7007004fd7a0" />
 
 ### Test de la connexion VLAN
