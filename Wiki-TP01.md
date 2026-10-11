@@ -51,7 +51,7 @@ Ensuite, nous allons dans les paramètres du DHCP de notre nouvelle interface po
 
 ## Installation de Proxmox dans la deuxième VM
 
-Une fois le Proxmox installé, nous pouvons nous rendre sur l'IP de celui-ci depuis le jump server pour y configurer les switchs virtuels.
+Une fois le Proxmox installé, nous pouvons nous rendre sur l'IP de celui-ci depuis le jump server pour y configurer les switchs virtuels.  
 <img width="653" height="359" alt="image" src="https://github.com/user-attachments/assets/659ec229-b2e1-44b7-8e0b-dc33c12fe9ab" />
 
 Une fois le linux bridge créé, nous pouvons nous occuper des disques. 
