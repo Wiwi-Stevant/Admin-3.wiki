@@ -1,3 +1,7 @@
+# Étudiants :
+* William Stevant
+* Eliott Sauvenière
+
 # Installation and discovery of the Proxmox hypervisor
 
 ## Objectif
