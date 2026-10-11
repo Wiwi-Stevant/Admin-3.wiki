@@ -71,3 +71,6 @@ Nous essayons d'effectuer un ping pour vérifier la connectivité réseau.
 
 Nous avons un problème avec le DHCP (pas étonnant)
 <img width="1919" height="926" alt="image" src="https://github.com/user-attachments/assets/999026b7-bbe6-40c8-ae9a-9394012f107c" />
+
+# Schéma réseau
+<img width="1218" height="832" alt="image" src="https://github.com/user-attachments/assets/315177aa-0335-43cc-9db3-2789443b696c" />
