@@ -8,7 +8,7 @@
 L'objectif de ce TP est de préparer l'infrastructure que nous allons utiliser pour les TP d'admin 3. Nous allons donc utiliser Proxmox qui possédera 3 VMs, 2 autres Proxmox et un Pfsense. Les 2 sous-proxmox auront aussi 2 VMs plus tard.
 
 ## Schéma réseau
-<img width="1218" height="832" alt="image" src="https://github.com/user-attachments/assets/315177aa-0335-43cc-9db3-2789443b696c" />
+<img width="2595" height="850" alt="image" src="https://github.com/user-attachments/assets/355dd5b8-be84-4560-b0ec-37b8fda108b2" />
 
 ## Connexion à Proxmox
 Nous nous sommes rendus sur le Proxmox de l'école via le (liens disponible dans le pdf)[https://hyp-01.lab.ephec-ti.be]. Une fois sur le site, nous entrons notre login (stu06) et notre mot de passe. Ensuite, nous changeons le realm en *Proxmox VE authentication server*.
