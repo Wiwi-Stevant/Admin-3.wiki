@@ -524,3 +524,11 @@ Après l'ajout, deux nouveaux stockages étaient présents :
 
 
 ---
+
+## 10 Migration  
+
+### 10.1 Préparation de la migration
+Pour faire notre migration, nous avons du supprimer un disque sur la VM100 car il nous empêchait de faire ma migration de notre hyp06 vers notre pve.
+
+### 10.2 Validation de la migration
+<img width="1910" height="679" alt="image" src="https://github.com/user-attachments/assets/d9d2a293-e9a6-4fff-8427-c3f2b5559695" />
