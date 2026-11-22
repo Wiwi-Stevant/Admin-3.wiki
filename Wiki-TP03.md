@@ -1,1 +1,14 @@
-...
+# Création du nouveau directory pour l'iso :  
+<img width="1910" height="763" alt="image" src="https://github.com/user-attachments/assets/23d070a1-b961-45a4-991a-d3727757bda4" />
+
+# Télécharger l'ios de Windows Server 2025 :  
+<img width="1910" height="777" alt="image" src="https://github.com/user-attachments/assets/3c89725b-f73e-4dae-b1db-fc70246d4bbd" />
+
+# Création du premier Windows Server :
+DC01 est le premier windows server.
+<img width="1910" height="802" alt="image" src="https://github.com/user-attachments/assets/cf356c52-31ba-4432-b565-00283a0cb4e9" />
+
+
+# Création du deuxième Windows Server :  
+CLIENT01 est le deuxième windows server.
+<img width="1902" height="806" alt="image" src="https://github.com/user-attachments/assets/b1117846-ad6f-45d3-879d-053cd5a93afc" />
