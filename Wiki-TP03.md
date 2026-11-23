@@ -12,3 +12,6 @@ DC01 est le premier windows server.
 # Création du deuxième Windows Server :  
 CLIENT01 est le deuxième windows server.
 <img width="1902" height="806" alt="image" src="https://github.com/user-attachments/assets/b1117846-ad6f-45d3-879d-053cd5a93afc" />
+
+# VLAN : 
+<img width="1165" height="487" alt="image" src="https://github.com/user-attachments/assets/e59f7d12-9288-40ff-aeab-eefb352808c5" />
