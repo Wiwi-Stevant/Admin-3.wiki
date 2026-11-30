@@ -15,3 +15,6 @@ CLIENT01 est le deuxième windows server.
 
 # VLAN : 
 <img width="1165" height="487" alt="image" src="https://github.com/user-attachments/assets/e59f7d12-9288-40ff-aeab-eefb352808c5" />
+
+# Firewall
+<img width="3840" height="2338" alt="image" src="https://github.com/user-attachments/assets/faaa9c91-ff04-4fde-a2bb-dfc948492c26" />
