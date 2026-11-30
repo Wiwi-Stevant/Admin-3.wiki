@@ -24,3 +24,4 @@ CLIENT01 est le deuxième windows server.
 
 # Vérification des testes : 
 <img width="1373" height="702" alt="image" src="https://github.com/user-attachments/assets/f1588ee3-cc59-4a64-a7c4-d611e045169b" />
+<img width="685" height="766" alt="image" src="https://github.com/user-attachments/assets/6fa90c3d-410a-4093-98ec-5be8b545310d" />
