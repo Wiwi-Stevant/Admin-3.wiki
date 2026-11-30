@@ -18,3 +18,6 @@ CLIENT01 est le deuxième windows server.
 
 # Firewall
 <img width="3840" height="2338" alt="image" src="https://github.com/user-attachments/assets/faaa9c91-ff04-4fde-a2bb-dfc948492c26" />
+
+# Installation role :  
+<img width="3840" height="2328" alt="image" src="https://github.com/user-attachments/assets/c38c9469-82bc-4dee-ac1c-00bdc0cde9f7" />
