@@ -21,3 +21,6 @@ CLIENT01 est le deuxième windows server.
 
 # Installation role :  
 <img width="3840" height="2328" alt="image" src="https://github.com/user-attachments/assets/c38c9469-82bc-4dee-ac1c-00bdc0cde9f7" />
+
+# Vérification des testes : 
+<img width="1373" height="702" alt="image" src="https://github.com/user-attachments/assets/f1588ee3-cc59-4a64-a7c4-d611e045169b" />
