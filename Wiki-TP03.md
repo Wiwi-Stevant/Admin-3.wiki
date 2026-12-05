@@ -28,3 +28,6 @@ CLIENT01 est le deuxième windows server.
 
 # Gérer l'AD avec la console ADUC :
 <img width="1546" height="966" alt="image" src="https://github.com/user-attachments/assets/1ec0896e-36f6-4225-a9b6-3fed016be059" />
+
+# Ajout du nom de domain au CLI06 :
+<img width="3840" height="2234" alt="image" src="https://github.com/user-attachments/assets/45154ad7-6e5f-4ed6-8ddc-818b18b84289" />
