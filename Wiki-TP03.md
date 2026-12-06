@@ -40,3 +40,6 @@ Et on peut vérifier sur DC06-01 dans Active Directory Users and Computers
 
 # Vérification de la synchronisation NTP de CLI06-01 :
 <img width="531" height="343" alt="image" src="https://github.com/user-attachments/assets/093015ae-db75-40b3-9380-80cc1de07b9b" />
+
+# Complexité des mots de passe :
+<img width="945" height="655" alt="image" src="https://github.com/user-attachments/assets/4b9f982c-c546-46fe-b970-14a6075b129d" />
