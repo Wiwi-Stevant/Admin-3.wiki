@@ -43,3 +43,6 @@ Et on peut vérifier sur DC06-01 dans Active Directory Users and Computers
 
 # Complexité des mots de passe :
 <img width="945" height="655" alt="image" src="https://github.com/user-attachments/assets/4b9f982c-c546-46fe-b970-14a6075b129d" />
+
+# Connection au CLI06-01 via le DC06-01 en remote desktop :  
+<img width="1906" height="952" alt="image" src="https://github.com/user-attachments/assets/3901a64c-c924-4a22-b6ad-8cda61959dd1" />
