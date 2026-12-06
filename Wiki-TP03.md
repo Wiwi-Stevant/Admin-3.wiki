@@ -31,3 +31,7 @@ CLIENT01 est le deuxième windows server.
 
 # Ajout du nom de domain au CLI06 :
 <img width="3840" height="2234" alt="image" src="https://github.com/user-attachments/assets/45154ad7-6e5f-4ed6-8ddc-818b18b84289" />
+
+# Connection au user du domaine :
+<img width="1907" height="959" alt="image" src="https://github.com/user-attachments/assets/19aad7f9-be89-4bfd-a666-b62b42cff37f" />
+
