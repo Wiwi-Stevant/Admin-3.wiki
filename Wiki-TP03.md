@@ -37,3 +37,6 @@ CLIENT01 est le deuxième windows server.
 
 Et on peut vérifier sur DC06-01 dans Active Directory Users and Computers  
 <img width="910" height="611" alt="image" src="https://github.com/user-attachments/assets/b1a4e895-f996-4ac8-b8ad-fd6254331e69" />
+
+# Vérification de la synchronisation NTP de CLI06-01 :
+<img width="531" height="343" alt="image" src="https://github.com/user-attachments/assets/093015ae-db75-40b3-9380-80cc1de07b9b" />
