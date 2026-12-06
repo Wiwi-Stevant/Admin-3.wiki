@@ -35,3 +35,5 @@ CLIENT01 est le deuxième windows server.
 # Connection au user du domaine :
 <img width="1907" height="959" alt="image" src="https://github.com/user-attachments/assets/19aad7f9-be89-4bfd-a666-b62b42cff37f" />
 
+Et on peut vérifier sur DC06-01 dans Active Directory Users and Computers  
+<img width="910" height="611" alt="image" src="https://github.com/user-attachments/assets/b1a4e895-f996-4ac8-b8ad-fd6254331e69" />
